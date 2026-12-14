@@ -10,6 +10,16 @@
 - Recent stabilization: generated MDF/MHF `mental_staff` ammo overlay was rolled back after crashes; original psyker staff ammo remains reserved for psyker staff weapons.
 - Recent shield work: added a dark-red Juggernaut energy shield locally; it still needs editor spawn/damage/recharge validation before release.
 
+## Unreleased - Documented Conquest / Roster Baseline (December 2026)
+
+These are previously recorded implementation changes, not a new source audit or runtime test:
+
+- Restructured MDF/MHF Conquest rosters, regiment stat bands and research progression.
+- Recorded Jackal Scout / Trooper / Alpha progression, Maroon mechanized packages, Keres Storm equipment assignments, and earlier Hectae support.
+- Repaired Doris Valkyrie and other entity references; removed retired formation references; recorded forcefield/shield work.
+- Last documented static sweep: 1,851 files, 89/89 Valkyrie references resolved, no reported parser or missing-reference errors in the checked categories.
+- Current gameplay validation, controlled balance testing, localization, trim proof and final release candidate remain open. Verify current local revision and dependency versions before recording pass results.
+
 ## Release Notes Draft
 
-Moon's Heretics Unit Pack is still WIP. The current Steam-prep focus is stability: boot safety, inventory/entity resolution, shield behavior, ammo discipline, localization coverage, and trimming only with zero-reference proof.
+Moon's Heretics Unit Pack is still WIP. The current Steam-prep focus is stability: boot safety, inventory/entity resolution, rebuilt Conquest progression, shield behavior, ammo discipline, localization coverage, and trimming only with zero-reference proof.
